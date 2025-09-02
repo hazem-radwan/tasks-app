@@ -1,0 +1,28 @@
+# Ignore build artifacts and compiled code
+/build/
+/dist/
+*.log
+*.exe
+*.dll
+*.o
+*.pyc
+
+# Ignore dependency directories
+/node_modules/
+/vendor/
+
+# Ignore IDE-specific files and directories
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Ignore environment variables and sensitive data
+.env
+config.local.json
+
+# Ignore temporary files
+*~
+#*#
+.bak
+.swp
